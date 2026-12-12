@@ -78,5 +78,3 @@ finally:
     print('Exception completed')
 '''
 
-
-
