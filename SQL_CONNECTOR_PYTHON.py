@@ -1,4 +1,4 @@
-import sqlite3
+'''import sqlite3
 order = sqlite3.connect('orders.db')
 delivery = order.cursor()
 delivery.execute("CREATE TABLE IF NOT EXISTS FLIPKART(ord_id number,prod_name varchar(50),price number)")
@@ -24,3 +24,4 @@ order.commit()
 
 # order_deliver = delivery.execute("SELECT prod_name FROM FLIPKART WHERE price<=20000")
 # print(list(order_deliver))
+'''
